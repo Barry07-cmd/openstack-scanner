@@ -1,5 +1,10 @@
-﻿__pycache__/
+__pycache__/
 *.pyc
 venv/
+openstack-venv/
 .env
+reports/
 report_*.json
+node_modules/
+dist/
+*.save
